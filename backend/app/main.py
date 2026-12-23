@@ -48,7 +48,10 @@ with _lock:
 app = FastAPI(title="Helmet and Safety-Gear Detection API")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=[
+        "https://helmet-dashboard-steel.vercel.app",
+    ],
+    allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
